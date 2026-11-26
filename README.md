@@ -56,9 +56,7 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meher-labidi&layout=compact&theme=radical&hide_border=true&hide=html,css" />
 </p>
 
-## 📚 Always Learning
 
-System Design · AI Agents · Docker · GitHub Actions · Django REST Framework
 
 ## 🤝 Open To
 
