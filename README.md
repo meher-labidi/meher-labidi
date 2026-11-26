@@ -32,6 +32,7 @@
   <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-2E7D32?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" />
