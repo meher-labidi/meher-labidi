@@ -1,6 +1,6 @@
 <h1 align="center">Hey there! I'm Meher Labidi 👋</h1>
 
-<h3 align="center">Python Backend Developer · Django · REST APIs · AI Agents</h3>
+<h3 align="center">Python Developer · Django · REST APIs · AI Agents</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/meher-labidi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
